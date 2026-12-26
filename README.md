@@ -21,7 +21,7 @@ I am a second-year student engineer specializing in scalable backend systems, au
 
 ---
 
-### Active Engineering Track: Project Bomb
+### Active Engineering Track: Project Helios
 
 I am currently collaborating on a team engineering project developing an enterprise-grade system designed to manage high-volume data streams and optimized network routing.
 
