@@ -15,7 +15,7 @@ I am a second-year student engineer specializing in scalable backend systems, au
 | Category | Environment Infrastructure |
 | :--- | :--- |
 | Core Languages | C / C++ / Python / Java |
-| Application Frameworks | Spring / Spring Boot / React.js |
+| Application Frameworks | FastAPI / React.js |
 | Local Intelligence | Ollama (Local LLM Workflows) |
 | Cloud & Databases | PostgreSQL / Microsoft Azure |
 
